@@ -8,7 +8,7 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 
 | 📱 App Name | 💾 Size | 🔧 Version | 🤖 Android Required |
 | --- | --- | --- | --- |
-| Astute Beta Server | 547 MB | 2.133.1 | 5.0+ |
+| Astute Beta Server | 535 MB | 2.133.1 | 5.0+ |
 
 ## Table of Contents
 
