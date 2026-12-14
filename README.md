@@ -47,7 +47,7 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 - 🔗 **Hashnode:** [astutebeta-server.hashnode.dev](https://astutebeta-server.hashnode.dev/astute-beta-server-ob55-apk-download-v2-133-1-535-mb-for-android-5-0-complete-guide)
 - 🔗 **Mozello:** [astute-beta-server.mozellosite.com](https://astute-beta-server.mozellosite.com/)
 - 🔗 **WriteUpCafe:** [writeupcafe.com](https://writeupcafe.com/astute-beta-server-ob55-apk-download-v2-133-1-535-mb-for-android-5-0-complete-guide)
- - 🔗 **Xobor:** [astute-beta-server.xobor.de](https://astute-beta-server.xobor.de/t2f34736-Astute-Beta-Server-OB-APK-Download-v-MB-for-Android-mdash-Complete-Guide.html) - **SimDif:** [astutebeta-server.simdif.com](https://astutebeta-server.simdif.com/astute-beta-server-ob55-apk-download.html) - **Wattpad:** [wattpad.com](https://www.wattpad.com/1678521572-astute-beta-server-ob55-apk-download-v2-133-1-535) - **Flipboard:** [flipboard.com](https://flipboard.com/@astutebetas2eao)
+ - 🔗 **Xobor:** [astute-beta-server.xobor.de](https://astute-beta-server.xobor.de/t2f34736-Astute-Beta-Server-OB-APK-Download-v-MB-for-Android-mdash-Complete-Guide.html) - **SimDif:** [astutebeta-server.simdif.com](https://astutebeta-server.simdif.com/astute-beta-server-ob55-apk-download.html) - **Wattpad:** [wattpad.com](https://www.wattpad.com/1678521572-astute-beta-server-ob55-apk-download-v2-133-1-535) - **Framer:** [astutebeta-server.framer.website](https://astutebeta-server.framer.website/) - **Flipboard:** [flipboard.com](https://flipboard.com/@astutebetas2eao)
 
 - 🔗 **Scoop.it:** [www.scoop.it](https://www.scoop.it/u/astutebeta-server)
 - 🔗 **Vocal:** [vocal.media](https://vocal.media/authors/astutebeta-server)
