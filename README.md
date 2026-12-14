@@ -78,3 +78,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - **Teletype:** [teletype.in](https://teletype.in/@astutebetaserver/astute-beta-server-ob55-apk-download-v21331)
 
+
+- **WebStarts:** [astute-beta-server.yourwebsitespace.com](https://astute-beta-server.yourwebsitespace.com/)
+
