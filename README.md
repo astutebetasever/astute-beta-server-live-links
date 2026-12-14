@@ -43,7 +43,9 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 - 🔗 **About.me:** [about.me](https://about.me/astutebeta-server)
 - 🔗 **Gravatar:** [gravatar.com](https://gravatar.com/astuteribetas)
 - 🔗 **Disqus:** [disqus.com](https://disqus.com/by/astutebeta_server/)
-- 🔗 **Mataroa:** [astutebetaserver.mataroa.blog](https://astutebetaserver.mataroa.blog/blog/astute-beta-server-ob55-apk-download-v21331-535-mb-for-android-50-complete-guide/)
+- 🔗 **Mataroa:** [astutebetaserver.mataroa.blog](https://astutebetaserver.mataroa.blog/blog/astute-beta-server-ob55-apk-download-v21331-535-mb-for-android-50-
+- 🔗 **Hashnode:** [astutebeta-server.hashnode.dev](https://astutebeta-server.hashnode.dev/astute-beta-server-ob55-apk-download-v2-133-1-535-mb-for-android-5-0-complete-guide)
+- 🔗 **Mozello:** [astute-beta-server.mozellosite.com](https://astute-beta-server.mozellosite.com/)
 - 🔗 **Flipboard:** [flipboard.com](https://flipboard.com/@astutebetas2eao)
 - 🔗 **Scoop.it:** [www.scoop.it](https://www.scoop.it/u/astutebeta-server)
 - 🔗 **Vocal:** [vocal.media](https://vocal.media/authors/astutebeta-server)
