@@ -75,3 +75,6 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 ## Conclusion
 
 If you decide to try the [astute beta server](https://astutebeta-server.com/), download the latest v2.133.1 APK carefully, install it on Android 5.0 or newer, register with a guest account, and keep your main account and credentials separate.
+
+- **Teletype:** [teletype.in](https://teletype.in/@astutebeta-server/astute-beta-server-ob55-apk-download-v21331)
+
