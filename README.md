@@ -19,37 +19,37 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 
 ## All Live Links
 
-- 🌐 **Website:** https://astutebeta-server.com/
-- 📄 **Google Docs detailed guide:** https://docs.google.com/document/d/1tamKahqcUqhvxl440sfDWM0qr65gW4J-H90X6anCcK8/edit?usp=sharing
-- 🔗 **Dev.to:** https://dev.to/astutebetaserver1/astute-beta-server-ob55-guide-to-join-install-play-j7a
-- 🔗 **Blogger:** https://astutebetaserver1.blogspot.com/
-- 🔗 **Medium:** https://medium.com/@astutebeta-server/beta-server-download-how-to-download-fix-failures-and-install-ob55-safely-2820003ae650
-- 🔗 **WordPress:** https://astutebetaserver0.wordpress.com/2026/12/12/ob55-update-what-is-new-and-how-to-play-it-first/
-- 🔗 **Substack:** https://astutebetaserver1.substack.com/p/astute-beta-server-ob55-apk
-- 🔗 **Tumblr:** https://www.tumblr.com/astutebeta-server/835782985201614848/astute-beta-free-fire-complete-guide-features
-- 🔗 **Weebly:** https://astutebeta-server.weebly.com/blog/astute-beta-new-apk-complete-guide-to-features-installation-and-safe-use
-- 🔗 **Strikingly:** https://astutebeta-server.mystrikingly.com/blog/astute-beta-free-fire-ob55-complete-guide-to-features-download-and-safe-use
-- 🔗 **Write.as:** https://write.as/astutebeta-server/astute-beta-server-ob55-early-access-guide-for-android-players
-- 🔗 **Telegraph:** https://telegra.ph/Astute-Beta-Server-OB55-A-Practical-Guide-to-Early-Testing-12-12
-- 🔗 **Ko-fi:** https://ko-fi.com/i/IX7Z72CC52X
-- 🔗 **Notion:** https://determined-scorpion-575.notion.site/Astute-Beta-FF-ID-Unlock-Guide-for-Android-Players-435513fb79a480c8989fefcdf4a069e9
-- 🔗 **Google Sites:** https://sites.google.com/view/astutebeta-server/home
-- 🔗 **Wix:** https://astuteribetas.wixsite.com/my-site-1
-- 🔗 **Wanderlog:** https://wanderlog.com/view/ngzmwlwdua/astute-beta-ob55-v2-mobile-gaming-guide-for-travelers-in-lahore
-- 🔗 **Jimdo:** https://astute-beta-server-1.jimdosite.com/
-- 🔗 **Yola:** https://hydroitch-jaach-wraufy.yolasite.com/
-- 🔗 **SITE123:** https://6b1e5a7ae9525.site123.me/
-- 🔗 **GitHub Pages:** https://astutebetasever.github.io/astute-beta-server-unlock-uid-to-unlock-page/
-- 🔗 **About.me:** https://about.me/astutebeta-server
-- 🔗 **Gravatar:** https://gravatar.com/astuteribetas
-- 🔗 **Disqus:** https://disqus.com/by/astutebeta_server/
-- 🔗 **Flipboard:** https://flipboard.com/@astutebetas2eao
-- 🔗 **Scoop.it:** https://www.scoop.it/u/astutebeta-server
-- 🔗 **Vocal:** https://vocal.media/authors/astutebeta-server
-- 🔗 **GitHub Profile:** https://github.com/astutebetasever
-- 🐙 **GitHub live links page:** https://astutebetasever.github.io/astute-beta-server-live-links/
-- 📦 **GitHub repository:** https://github.com/astutebetasever/astute-beta-server-live-links
-- 🎮 **Related GitHub OB55 page:** https://github.com/astutebetasever/OB55-Free-Fire
+- 🌐 **Website:** [astutebeta-server.com](https://astutebeta-server.com/)
+- 📄 **Google Docs detailed guide:** [docs.google.com](https://docs.google.com/document/d/1tamKahqcUqhvxl440sfDWM0qr65gW4J-H90X6anCcK8/edit?usp=sharing)
+- 🔗 **Dev.to:** [dev.to](https://dev.to/astutebetaserver1/astute-beta-server-ob55-guide-to-join-install-play-j7a)
+- 🔗 **Blogger:** [astutebetaserver1.blogspot.com](https://astutebetaserver1.blogspot.com/)
+- 🔗 **Medium:** [medium.com](https://medium.com/@astutebeta-server/beta-server-download-how-to-download-fix-failures-and-install-ob55-safely-2820003ae650)
+- 🔗 **WordPress:** [astutebetaserver0.wordpress.com](https://astutebetaserver0.wordpress.com/2026/12/12/ob55-update-what-is-new-and-how-to-play-it-first/)
+- 🔗 **Substack:** [astutebetaserver1.substack.com](https://astutebetaserver1.substack.com/p/astute-beta-server-ob55-apk)
+- 🔗 **Tumblr:** [www.tumblr.com](https://www.tumblr.com/astutebeta-server/835782985201614848/astute-beta-free-fire-complete-guide-features)
+- 🔗 **Weebly:** [astutebeta-server.weebly.com](https://astutebeta-server.weebly.com/blog/astute-beta-new-apk-complete-guide-to-features-installation-and-safe-use)
+- 🔗 **Strikingly:** [astutebeta-server.mystrikingly.com](https://astutebeta-server.mystrikingly.com/blog/astute-beta-free-fire-ob55-complete-guide-to-features-download-and-safe-use)
+- 🔗 **Write.as:** [write.as](https://write.as/astutebeta-server/astute-beta-server-ob55-early-access-guide-for-android-players)
+- 🔗 **Telegraph:** [telegra.ph](https://telegra.ph/Astute-Beta-Server-OB55-A-Practical-Guide-to-Early-Testing-12-12)
+- 🔗 **Ko-fi:** [ko-fi.com](https://ko-fi.com/i/IX7Z72CC52X)
+- 🔗 **Notion:** [determined-scorpion-575.notion.site](https://determined-scorpion-575.notion.site/Astute-Beta-FF-ID-Unlock-Guide-for-Android-Players-435513fb79a480c8989fefcdf4a069e9)
+- 🔗 **Google Sites:** [sites.google.com](https://sites.google.com/view/astutebeta-server/home)
+- 🔗 **Wix:** [astuteribetas.wixsite.com](https://astuteribetas.wixsite.com/my-site-1)
+- 🔗 **Wanderlog:** [wanderlog.com](https://wanderlog.com/view/ngzmwlwdua/astute-beta-ob55-v2-mobile-gaming-guide-for-travelers-in-lahore)
+- 🔗 **Jimdo:** [astute-beta-server-1.jimdosite.com](https://astute-beta-server-1.jimdosite.com/)
+- 🔗 **Yola:** [hydroitch-jaach-wraufy.yolasite.com](https://hydroitch-jaach-wraufy.yolasite.com/)
+- 🔗 **SITE123:** [6b1e5a7ae9525.site123.me](https://6b1e5a7ae9525.site123.me/)
+- 🔗 **GitHub Pages:** [astutebetasever.github.io](https://astutebetasever.github.io/astute-beta-server-unlock-uid-to-unlock-page/)
+- 🔗 **About.me:** [about.me](https://about.me/astutebeta-server)
+- 🔗 **Gravatar:** [gravatar.com](https://gravatar.com/astuteribetas)
+- 🔗 **Disqus:** [disqus.com](https://disqus.com/by/astutebeta_server/)
+- 🔗 **Flipboard:** [flipboard.com](https://flipboard.com/@astutebetas2eao)
+- 🔗 **Scoop.it:** [www.scoop.it](https://www.scoop.it/u/astutebeta-server)
+- 🔗 **Vocal:** [vocal.media](https://vocal.media/authors/astutebeta-server)
+- 🔗 **GitHub Profile:** [github.com](https://github.com/astutebetasever)
+- 🐙 **GitHub live links page:** [astutebetasever.github.io](https://astutebetasever.github.io/astute-beta-server-live-links/)
+- 📦 **GitHub repository:** [github.com](https://github.com/astutebetasever/astute-beta-server-live-links)
+- 🎮 **Related GitHub OB55 page:** [github.com](https://github.com/astutebetasever/OB55-Free-Fire)
 
 ## Pros and Cons
 
