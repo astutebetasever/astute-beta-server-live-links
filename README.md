@@ -90,3 +90,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **JSFiddle:** [jsfiddle.net](https://jsfiddle.net/astutebeta_server/1o9vmf0k/9/) — astute beta new apk guide
 
+
+- 🔗 **Hugging Face:** [huggingface.co](https://huggingface.co/spaces/astutebeta-server/astute-beta-apk-download-guide) — astute beta apk download guide
+
