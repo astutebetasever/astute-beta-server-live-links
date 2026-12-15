@@ -85,3 +85,5 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 - 🔗 **Quora:** [quora.com](https://astutebetaserverob56guide.quora.com/) — astute beta server ob56 guide
 
 - 🔗 **LinkedIn:** [linkedin.com](https://www.linkedin.com/pulse/astute-beta-server-ob56-guide-download-install-features-server-ytcoc/) — astute beta server ob56 guide
+
+- 🔗 **StackBlitz:** [stackblitz.com](https://stackblitz.com/edit/astute-beta-server-ob56-guide) — astute beta server ob56 guide
