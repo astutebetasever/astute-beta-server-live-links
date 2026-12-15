@@ -81,3 +81,5 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - **WebStarts:** [astute-beta-server.yourwebsitespace.com](https://astute-beta-server.yourwebsitespace.com/)
 
+
+- 🔗 **Quora:** [quora.com](https://astutebetaserverob56.quora.com/) — astute beta server ob56 guide
