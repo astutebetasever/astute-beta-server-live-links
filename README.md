@@ -97,3 +97,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **Suno:** [suno.com](https://suno.com/song/b18ce142-59c9-4498-a361-d8ec1bad0953) — astute beta ff download guide
 
+
+- 🔗 **ElevenLabs:** [elevenlabs.io](https://elevenlabs.io/app/image-video/history?modality=image&generationId=pi8gXzwRMtmjCiN5IwJe) — astute beta ff download guide
+
