@@ -53,8 +53,8 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 - 🔗 **Vocal:** [vocal.media](https://vocal.media/authors/astutebeta-server)
 - 🔗 **GitHub Profile:** [github.com](https://github.com/astutebetasever)
 - 🔗 **HackerNoon:** [hackernoon.com](https://hackernoon.com/preview/6b20dd0f60a79159bc37594e) — astute beta server ob56 guide (submitted, in editor review)- 🔗 **CodePen:** [codepen.io](https://codepen.io/Astutebeta-Server/pen/01a2788d-b8e4-769a-bc42-160d91b1d485) — astute beta server ob56 guide- 🐙 **GitHub live links page:** [astutebetasever.github.io](https://astutebetasever.github.io/astute-beta-server-live-links/)
-- 🔗 **Observable:** [observablehq.com](https://observablehq.com/@astutebeta-server/astute-beta-server-ob-56-guide-download-install-features-pros-cons-and-faq) — astute beta server ob56 guide- 📦 **GitHub repository:** [github.com](https://github.com/astutebetasever/astute-beta-server-live-links)
-- 🎮 **Related GitHub OB55 page:** [github.com](https://github.com/astutebetasever/OB55-Free-Fire)
+- 🔗 **Product Hunt:** [producthunt.com](https://www.producthunt.com/products/astute-beta-server-ob56) — astute beta server ob56 guide- 🔗 **Observable:** [observablehq.com](https://observablehq.com/@astutebeta-server/astute-beta-server-ob-56-guide-download-install-features-pros-cons-and-faq) — astute beta server ob56 guide- 📦 **GitHub repository:** [github.com](https://github.com/astutebetasever/astute-beta-server-live-links)
+- 🔗 **Observable:** [observablehq.com](https://observablehq.com/@astutebeta-server/astute-beta-server-ob-56-guide-download-install-features-pros-cons-and-faq) — astute beta server ob56 guide- 🎮 **Related GitHub OB55 page:** [github.com](https://github.com/astutebetasever/OB55-Free-Fire)
 
 ## Pros and Cons
 
