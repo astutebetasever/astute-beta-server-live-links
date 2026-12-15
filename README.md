@@ -52,7 +52,7 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 - 🔗 **Scoop.it:** [www.scoop.it](https://www.scoop.it/u/astutebeta-server)
 - 🔗 **Vocal:** [vocal.media](https://vocal.media/authors/astutebeta-server)
 - 🔗 **GitHub Profile:** [github.com](https://github.com/astutebetasever)
-- 🐙 **GitHub live links page:** [astutebetasever.github.io](https://astutebetasever.github.io/astute-beta-server-live-links/)
+- 🔗 **HackerNoon:** [hackernoon.com](https://hackernoon.com/preview/6b20dd0f60a79159bc37594e) — astute beta server ob56 guide (submitted, in editor review)- 🐙 **GitHub live links page:** [astutebetasever.github.io](https://astutebetasever.github.io/astute-beta-server-live-links/)
 - 📦 **GitHub repository:** [github.com](https://github.com/astutebetasever/astute-beta-server-live-links)
 - 🎮 **Related GitHub OB55 page:** [github.com](https://github.com/astutebetasever/OB55-Free-Fire)
 
