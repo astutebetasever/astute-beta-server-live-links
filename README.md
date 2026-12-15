@@ -87,3 +87,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 - 🔗 **LinkedIn:** [linkedin.com](https://www.linkedin.com/pulse/astute-beta-server-ob56-guide-download-install-features-server-ytcoc/) — astute beta server ob56 guide
 
 - 🔗 **StackBlitz:** [stackblitz.com](https://stackblitz.com/edit/astute-beta-server-ob56-guide) — astute beta server ob56 guide
+
+- 🔗 **JSFiddle:** [jsfiddle.net](https://jsfiddle.net/astutebeta_server/1o9vmf0k/9/) — astute beta new apk guide
+
