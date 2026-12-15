@@ -93,3 +93,4 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **Hugging Face:** [huggingface.co](https://huggingface.co/spaces/astutebeta-server/astute-beta-apk-download-guide) — astute beta apk download guide
 
+- 🔗 **Gamma:** [gamma.app](https://gamma.app/docs/zv5aub172jip0rn) — astute beta ff apk guide
