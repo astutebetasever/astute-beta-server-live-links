@@ -105,3 +105,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 - 🔗 **MediaFire:** [mediafire.com](https://www.mediafire.com/file/ft7z77nmsqfndd5/astute-cover.png/file) — astute beta server apk download
 - 🔗 **Google Support:** [support.google.com](https://support.google.com/googleplay/thread/481587146) — Free Fire OB56 update not showing in Google Play
 - 🔗 **Google Support:** [support.google.com](https://support.google.com/googleplay/thread/481587196) — Free Fire OB56 download pending in Google Play
+
+- 🔗 **Adobe Community:** [community.adobe.com](https://community.adobe.com/questions-712/how-can-i-keep-gaming-poster-text-readable-on-mobile-1660572) — How can I keep gaming poster text readable on mobile?
+
