@@ -108,3 +108,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **Adobe Community:** [community.adobe.com](https://community.adobe.com/questions-712/how-can-i-keep-gaming-poster-text-readable-on-mobile-1660572) — How can I keep gaming poster text readable on mobile?
 
+
+- 🔗 **Microsoft Q&A:** [learn.microsoft.com](https://learn.microsoft.com/en-us/answers/questions/6104906/why-do-android-gaming-guide-images-look-blurry-whe) — Why do Android gaming guide images look blurry when I open them on Windows?
+
