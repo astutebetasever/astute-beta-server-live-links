@@ -121,3 +121,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **Lenovo Community:** [forums.lenovo.com](https://forums.lenovo.com/topic/view/15849/10057576) — How can I keep gaming poster text sharp on a Lenovo laptop display?
 
+
+
+- 🔗 **Civitai:** [civitai.com](https://civitai.com/articles/41509/astute-beta-ff-download-guide) — astute beta ff download guide
