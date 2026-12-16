@@ -100,3 +100,8 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **ElevenLabs:** [elevenlabs.io](https://elevenlabs.io/app/image-video/history?modality=image&generationId=pi8gXzwRMtmjCiN5IwJe) — astute beta ff download guide
 
+
+
+- 🔗 **MediaFire:** [mediafire.com](https://www.mediafire.com/file/ft7z77nmsqfndd5/astute-cover.png/file) — astute beta server apk download
+- 🔗 **Google Support:** [support.google.com](https://support.google.com/googleplay/thread/481587146) — Free Fire OB56 update not showing in Google Play
+- 🔗 **Google Support:** [support.google.com](https://support.google.com/googleplay/thread/481587196) — Free Fire OB56 download pending in Google Play
