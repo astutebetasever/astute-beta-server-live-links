@@ -118,3 +118,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **Dell Community:** [dell.com](https://www.dell.com/community/en/conversations/monitors/how-can-i-keep-gaming-poster-text-sharp-on-a-dell-monitor/6b226701380cd3798c0956d8) — How can I keep gaming poster text sharp on a Dell monitor?
 
+
+- 🔗 **Lenovo Community:** [forums.lenovo.com](https://forums.lenovo.com/topic/view/15849/10057576) — How can I keep gaming poster text sharp on a Lenovo laptop display?
+
