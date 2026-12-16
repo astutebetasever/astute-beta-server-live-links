@@ -124,3 +124,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 
 - 🔗 **Civitai:** [civitai.com](https://civitai.com/articles/41509/astute-beta-ff-download-guide) — astute beta ff download guide
+
+- 🔗 **ASUS ZenTalk:** [zentalk.asus.com](https://zentalk.asus.com/t5/rog-phone-9/how-can-i-keep-gaming-poster-text-sharp-on-an-asus-phone-display/m-p/514394#M1983) — How can I keep gaming poster text sharp on an ASUS phone display?
+
