@@ -56,7 +56,8 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 - 🔗 **Product Hunt:** [producthunt.com](https://www.producthunt.com/products/astute-beta-server-ob56) — astute beta server ob56 guide- 🔗 **Observable:** [observablehq.com](https://observablehq.com/@astutebeta-server/astute-beta-server-ob-56-guide-download-install-features-pros-cons-and-faq) — astute beta server ob56 guide- 📦 **GitHub repository:** [github.com](https://github.com/astutebetasever/astute-beta-server-live-links)
 - 🔗 **Observable:** [observablehq.com](https://observablehq.com/@astutebeta-server/astute-beta-server-ob-56-guide-download-install-features-pros-cons-and-faq) — astute beta server ob56 guide- 🎮 **Related GitHub OB55 page:** [github.com](https://github.com/astutebetasever/OB55-Free-Fire)
 
-- 🎨 **Behance guide design:** [behance.net](https://www.behance.net/gallery/260041553/Astute-Beta-Server-Guide-Design)- 🎨 **Dribbble guide design:** [dribbble.com](https://dribbble.com/shots/27982370-Astute-Beta-Server-OB55-Guide-Design)## Pros and Cons
+- 🎨 **Behance guide design:** [behance.net](https://www.behance.net/gallery/260041553/Astute-Beta-Server-
+- Guide-Design)- 🎨 **Dribbble guide design:** [dribbble.com](https://dribbble.com/shots/27982370-Astute-Beta-Server-OB55-Guide-Design)## Pros and Cons
 
 ✅ **Pros:** early access to upcoming content; test new weapons, maps and characters first; regular updates during testing; possible beta rewards.
 
@@ -127,3 +128,4 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **ASUS ZenTalk:** [zentalk.asus.com](https://zentalk.asus.com/t5/rog-phone-9/how-can-i-keep-gaming-poster-text-sharp-on-an-asus-phone-display/m-p/514394#M1983) — How can I keep gaming poster text sharp on an ASUS phone display?
 
+- **Intel Community:** [community.intel.com](https://community.intel.com/t/external-display-flickers-at-144hz-on-intel-iris-xe-which-graphics-settings-should-i-check/145725) - external display flicker question
