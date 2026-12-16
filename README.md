@@ -111,3 +111,5 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **Microsoft Q&A:** [learn.microsoft.com](https://learn.microsoft.com/en-us/answers/questions/6104906/why-do-android-gaming-guide-images-look-blurry-whe) — Why do Android gaming guide images look blurry when I open them on Windows?
 
+
+- 🔗 **Samsung Community:** [community.samsung.com](https://community.samsung.com/us/conversations/gaming/how-can-i-keep-gaming-poster-images-sharp-on-a-galaxy-phone/6b2264370789696d6065e3fa) — How can I keep gaming poster images sharp on a Galaxy phone?
