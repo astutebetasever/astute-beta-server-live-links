@@ -113,3 +113,5 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 
 - 🔗 **Samsung Community:** [community.samsung.com](https://community.samsung.com/us/conversations/gaming/how-can-i-keep-gaming-poster-images-sharp-on-a-galaxy-phone/6b2264370789696d6065e3fa) — How can I keep gaming poster images sharp on a Galaxy phone?
+
+- 🔗 **HP Support Community:** [h30434.www3.hp.com](https://h30434.www3.hp.com/t5/Printer-Ink-Cartridges-Print-Quality/How-can-I-print-gaming-poster-images-with-sharp-text-on-an/m-p/9756556#M139700) — How can I print gaming poster images with sharp text on an HP printer?
