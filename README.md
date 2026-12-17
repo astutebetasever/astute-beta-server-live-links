@@ -132,3 +132,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - 🔗 **Observable (updated):** [observablehq.com](https://observablehq.com/@astute-beta-server/gaming-display-settings-checklist-144-hz-flicker-checks) — Gaming display settings checklist
 
+
+- 🔗 Teletype: [teletype.in](https://teletype.in/@astuteri/astute-beta-ob55-v2-india) — astute beta ob55 v2 India guide
+
