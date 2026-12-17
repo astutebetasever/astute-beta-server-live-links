@@ -129,3 +129,6 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 - 🔗 **ASUS ZenTalk:** [zentalk.asus.com](https://zentalk.asus.com/t5/rog-phone-9/how-can-i-keep-gaming-poster-text-sharp-on-an-asus-phone-display/m-p/514394#M1983) — How can I keep gaming poster text sharp on an ASUS phone display?
 
 - **Intel Community:** [community.intel.com](https://community.intel.com/t/external-display-flickers-at-144hz-on-intel-iris-xe-which-graphics-settings-should-i-check/145725) - external display flicker question
+
+- 🔗 **Observable (updated):** [observablehq.com](https://observablehq.com/@astute-beta-server/gaming-display-settings-checklist-144-hz-flicker-checks) — Gaming display settings checklist
+
