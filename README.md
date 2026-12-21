@@ -77,6 +77,35 @@ Good news for Free Fire players who want to see upcoming content early. The [ast
 
 If you decide to try the [astute beta server](https://astutebeta-server.com/), download the latest v2.133.1 APK carefully, install it on Android 5.0 or newer, register with a guest account, and keep your main account and credentials separate.
 
+
+## Today / Yesterday Live Links
+
+- [justpaste.it](https://justpaste.it/)
+- [rentry.co](https://rentry.co/)
+- [anotepad.com](https://anotepad.com/)
+- [dpaste.org](https://dpaste.org/)
+- [notes.io](https://notes.io/)
+- [paste2.org](https://paste2.org/)
+- [paste.rs](https://paste.rs/)
+- [pastebin.pl](https://pastebin.pl/)
+- [pastebin.ai](https://pastebin.ai/)
+- [shrib.com](https://shrib.com/)
+- [hackmd.io](https://hackmd.io/)
+- [clickup.com](https://clickup.com/)
+- [trello.com](https://trello.com/)
+- [airtable.com](https://airtable.com/)
+- [monday.com](https://monday.com/)
+- [discord.gg](https://discord.gg/)
+- [steemit.com](https://steemit.com/)
+- [indiehackers.com](https://www.indiehackers.com/)
+- [gaming.stackexchange.com](https://gaming.stackexchange.com/)
+- [ghost.io](https://ghost.io/)
+- [issuu.com](https://issuu.com/)
+- [digitalpoint.com](https://www.digitalpoint.com/)
+- [warriorforum.com](https://www.warriorforum.com/)
+- [blackhatworld.com](https://www.blackhatworld.com/)
+- [sitepoint.com](https://www.sitepoint.com/)
+
 - **Teletype:** [teletype.in](https://teletype.in/@astutebetaserver/astute-beta-server-ob55-apk-download-v21331)
 
 
