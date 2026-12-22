@@ -82,7 +82,14 @@ If you decide to try the [astute beta server](https://astutebeta-server.com/), d
 
 - [justpaste.it](https://justpaste.it/astute-beta-server-ob56)
 - [rentry.co](https://rentry.co/astute-beta-server-ob56-guide)
-- [anotepad.com](https://anotepad.com/note/read/ibc4ik2i)
+
+- [logic-sunrise.com](https://www.logic-sunrise.com/forums/topic/109934-astute-beta-server-ob55ob56-guide/)
+- [getlisteduae.com](https://www.getlisteduae.com/listings/astute-beta-server-ob55-and-ob56-guide-features-faq-pros-and-cons)
+- [natthadon-sanengineering.com](https://www.natthadon-sanengineering.com/forum/topic/336298/astute-beta-server-ob55-+-ob56-guide:-features,-pros,-cons-and-faq)
+- [reviewadda.com](https://www.reviewadda.com/asks/what-is-the-astute-beta-server-ob55-and-ob56-guide)
+- [sketchfab.com](https://sketchfab.com/3d-models/astute-beta-server-ob55-ob56-guide-6c31e0e4bb0d40e5aa8a56da0f9d34c4)
+- [mixcloud.com](https://www.mixcloud.com/astuteribetas/astute-beta-server-ob55-ob56-podcast-free-fire-beta-guide-faq-pros-cons/
+- - [anotepad.com](https://anotepad.com/note/read/ibc4ik2i)
 - [dpaste.org](https://dpaste.org/FkVdj)
 - [notes.io](https://notes.io/eJCRw)
 - [paste2.org](https://paste2.org/MjwbxkAY)
